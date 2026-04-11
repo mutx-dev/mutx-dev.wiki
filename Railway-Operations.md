@@ -28,6 +28,9 @@ Railway is one of the managed hosting lanes for MUTX.
 - env vars differ between expected and actual service layout
 - health looks green while readiness or public surface truth is broken
 
+## Anti-pattern
+Confusing “deployed” with “publicly coherent”.
+
 ## Related pages
 - [[Deployment]]
 - [[Infrastructure and Helm Operations]]

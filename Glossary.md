@@ -1,5 +1,8 @@
 # Glossary
 
+## What this page should do
+Make MUTX vocabulary explicit so people stop using the same word for three different things.
+
 ## MUTX
 Source-available control plane for running AI agents in production.
 
@@ -26,3 +29,9 @@ When browser/UI posture claims more maturity than the backend contract really su
 
 ## Docs drift
 When prose, GitBook, or examples diverge from source code and OpenAPI truth.
+
+## Why this matters
+Teams rot faster when vocabulary is fuzzy.
+
+## Anti-pattern
+Using “shipped”, “supported”, “live”, and “preview” like they all mean the same thing.

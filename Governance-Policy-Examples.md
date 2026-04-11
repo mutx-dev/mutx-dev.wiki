@@ -8,12 +8,19 @@ MUTX uses Faramesh policy packs and governance controls to turn risky action int
 - infra-bot
 - customer-support
 
-## Why this matters
-Governance only matters if the operator can understand what policy shape is being enforced.
+## What questions this page should answer
+- what kinds of governance posture MUTX actually ships
+- where policy examples and pack truth live
 
 ## Source of truth
 - `cli/policies/`
 - docs/governance.md
+
+## What can drift
+Policy examples in docs can sound richer or broader than the actually shipped operator path.
+
+## Anti-pattern
+Treating example policies like proof that every governance workflow is equally mature in UI and CLI.
 
 ## Related pages
 - [[Observability and Governance]]

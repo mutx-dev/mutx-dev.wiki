@@ -28,5 +28,11 @@ This page answers the practical contributor question: where should a change actu
 - `lib/docs.ts`
 - `app/docs/`
 
+## What can drift
+People patch symptoms in the wrong layer and then wonder why the system keeps lying.
+
+## Anti-pattern
+Fixing a contract bug in UI copy instead of the route or proxy layer that actually owns it.
+
 ## Rule
 Put behavior where the real owner of that surface lives. Do not patch symptoms in the wrong layer.

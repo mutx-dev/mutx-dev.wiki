@@ -2,6 +2,10 @@
 
 This page is the fast map for debugging the system without wandering blindly.
 
+## What this page should answer
+- where to go first for the class of failure you have
+- which companion pages give real debugging leverage
+
 ## If the problem is auth
 See:
 - [[Runbook - Auth or Login Is Broken]]
@@ -30,3 +34,6 @@ See:
 - [[Sessions, Runs, and Traces]]
 - [[Swarms]]
 - [[RAG and Scheduler]]
+
+## Anti-pattern
+Trying to debug MUTX from the prettiest page instead of the truest one.

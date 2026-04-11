@@ -2,6 +2,10 @@
 
 This is the fast map of major API prefix families.
 
+## What this page should answer
+- which top-level backend families exist
+- where to jump when you know the prefix but not the file
+
 ## Core families
 - `/v1/auth`
 - `/v1/agents`
@@ -20,6 +24,9 @@ This is the fast map of major API prefix families.
 - `src/api/main.py`
 - `src/api/routes/`
 - `docs/api/openapi.json`
+
+## What can drift
+Prefix lists in docs can survive long after route semantics change underneath them.
 
 ## Companion pages
 - [[Control Plane API]]

@@ -26,5 +26,15 @@ This page answers: what should I validate for each surface?
 - `/ready`
 - `/v1/*` contract truth
 
+## What this page should answer
+- what “good” means per surface
+- which checks belong to each lane
+
+## What can drift
+One surface goes green and people assume the whole system is green.
+
+## Anti-pattern
+Using one healthy route or one pretty page as proof that the whole product is coherent.
+
 ## Rule
 Every surface has to earn its claims separately.
