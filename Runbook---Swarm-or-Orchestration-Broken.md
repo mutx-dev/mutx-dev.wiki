@@ -11,5 +11,20 @@
 3. `app/dashboard/swarm/`
 4. tests covering swarm persistence/lifecycle
 
+## Operator questions
+- is orchestration broken in backend, browser shell, or both
+- is the page stable or still effectively preview
+- does persisted swarm state exist or is the UI gesturing at intent
+
+## Common failure modes
+- orchestration UI gets ahead of backend lifecycle behavior
+- state appears in one shell but not in persisted backend truth
+- preview orchestration lanes get mistaken for stable operator tooling
+
 ## Rule
 Do not call orchestration finished because the UI has nice boxes.
+
+## Related pages
+- [[Swarms]]
+- [[Operator Dashboard Map]]
+- [[Debugging MUTX]]

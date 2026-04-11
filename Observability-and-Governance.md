@@ -2,6 +2,12 @@
 
 MUTX is built to make agent operations legible.
 
+## What questions this page should answer
+- how MUTX proves what happened
+- where telemetry truth lives
+- what governance actually does today
+- where CLI/dashboard/operator flows still differ
+
 ## Observability
 OpenTelemetry is used across the platform.
 
@@ -34,11 +40,6 @@ Current capabilities include:
 - Prometheus metrics export
 - SPIFFE/SPIRE workload identity
 
-Reality check:
-- governance exists and is useful
-- some governance/operator flows remain CLI-first or preview-heavy
-- not every governance feature has a full polished dashboard editor yet
-
 ## Practical operator use
 Use observability/governance to answer:
 - what did the agent do
@@ -46,6 +47,30 @@ Use observability/governance to answer:
 - what approval or denial path existed
 - what policy or runtime posture applied
 
-## Source docs
-- https://github.com/mutx-dev/mutx-dev/blob/main/AGENTS.md
-- https://github.com/mutx-dev/mutx-dev/blob/main/docs/surfaces.md
+## Source of truth in code
+- `src/api/routes/telemetry.py`
+- `src/api/middleware/tracing.py`
+- `sdk/mutx/telemetry.py`
+- governance CLI commands and policy packs
+- docs/governance.md
+
+## What can drift
+- dashboard storytelling outrunning telemetry/governance reality
+- policy examples in docs diverging from shipped packs
+- operator assumptions that browser flows cover every governance operation
+
+## Failure modes
+- metrics exist but do not answer the operator question that matters
+- approval path exists but is only clearly usable in CLI/TUI
+- governance prose sounds broader than the real implemented path
+
+## Reality check
+- governance exists and is useful
+- some governance/operator flows remain CLI-first or preview-heavy
+- not every governance feature has a full polished dashboard editor yet
+
+## Related pages
+- [[Governance Policy Examples]]
+- [[Approvals and Governance Workflows]]
+- [[How to Audit a Bad Run]]
+- [[Debugging MUTX]]

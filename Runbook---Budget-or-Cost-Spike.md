@@ -18,5 +18,20 @@ pytest
 npm run build
 ```
 
+## Operator questions
+- is this real spend or a reporting issue
+- do budget and run/cost records reconcile
+- is the browser summarizing stale or incomplete backend data
+
+## Common failure modes
+- budget route and analytics route disagree on what counts as usage
+- dashboard budget cards hide backend record gaps
+- operators trust rounded summaries without checking run-level cost truth
+
 ## Rule
 Cost visibility that cannot be traced back to real backend records is theater.
+
+## Related pages
+- [[Budgets and Usage]]
+- [[Analytics and Observability Surfaces]]
+- [[How to Audit a Bad Run]]

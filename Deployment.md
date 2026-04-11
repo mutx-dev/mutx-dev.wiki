@@ -2,6 +2,12 @@
 
 MUTX supports multiple deployment lanes.
 
+## What questions this page should answer
+- which deployment path fits this operator
+- what commands actually bring the system up
+- what infra validation is trusted
+- where hosting truth lives in the repo
+
 ## Main deployment modes
 - hosted operator setup via CLI
 - local Docker-backed setup
@@ -42,6 +48,12 @@ mutx setup local
 mutx doctor
 ```
 
+## Source of truth in code and config
+- `infrastructure/`
+- `infrastructure/helm/`
+- `docs/deployment/`
+- release/download app routes when deployment posture affects public claims
+
 ## Infra validation
 ```bash
 make -C infrastructure tf-fmt
@@ -51,14 +63,23 @@ make -C infrastructure ansible-lint
 make -C infrastructure monitor-validate
 ```
 
-## Deployment truth
-Use repo config and infra code as the real source, not marketing copy.
+## What can drift
+- hosted setup prose versus actual CLI behavior
+- local bootstrap docs versus current runtime requirements
+- infra docs versus checked-in Terraform/Ansible/Helm config
+- public domain assumptions versus Railway or current production reality
 
-Primary locations:
-- `infrastructure/`
-- `infrastructure/helm/`
-- `docs/deployment/`
+## Failure modes
+- app boots but DB/readiness is not actually healthy
+- docs claim a deploy path that no longer matches scripts/config
+- hosted/public surface URLs differ from build-time env assumptions
 
-References:
+## Related pages
+- [[Infrastructure and Helm Operations]]
+- [[Railway Operations]]
+- [[Local-Developer-Bootstrap]]
+- [[Release Operator Checklist]]
+
+## References
 - https://github.com/mutx-dev/mutx-dev/blob/main/docs/deployment/quickstart.md
 - https://github.com/mutx-dev/mutx-dev/blob/main/docs/deployment/local-developer-bootstrap.md

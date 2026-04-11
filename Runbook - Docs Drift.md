@@ -20,5 +20,20 @@ python scripts/generate_openapi.py
 npm run generate-types
 ```
 
+## Operator questions
+- is the bug in prose or in code
+- is GitBook/rendering stale or is repo content stale
+- is SUMMARY-driven nav still aligned with docs routes
+
+## Common failure modes
+- README/SUMMARY truth diverges from rendered docs navigation
+- prose examples lag behind route/auth changes
+- docs platform rendering hides the fact that source content drifted weeks ago
+
 ## Rule
 GitHub repo truth first. GitBook is downstream, not canonical.
+
+## Related pages
+- [[Docs Platform Internals]]
+- [[Workflow---Validate-Docs-Truth]]
+- [[Where to Edit What]]

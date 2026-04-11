@@ -19,5 +19,20 @@ npm run typecheck
 pytest
 ```
 
+## Operator questions
+- is this a backend gap or a browser-shell gap
+- is the route real but the UI partial
+- is a preview path being framed like a supported one
+
+## Common failure modes
+- same-origin proxy shape differs from direct backend shape
+- dashboard card exists but underlying route contract is incomplete
+- copy promises parity where only partial browser support exists
+
 ## Decision rule
 If backend is real and dashboard is partial, document it as partial. Do not lie with UI copy.
+
+## Related pages
+- [[Operator Dashboard Map]]
+- [[Dashboard Page-by-Page Map]]
+- [[Control Plane API]]
