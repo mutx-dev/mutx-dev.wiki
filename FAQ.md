@@ -4,7 +4,7 @@
 A source-available control plane for running AI agents in production.
 
 ## Is MUTX just a demo UI?
-No. It has a real FastAPI backend, operator dashboard, CLI, SDK, deployment assets, and observability substrate. Some surfaces are still preview, and those should be called preview.
+No. It has a real backend, dashboard, CLI, SDK, deploy substrate, and observability stack. Some surfaces are preview. They should stay labeled preview.
 
 ## What is the canonical API base?
 `/v1/*` on the backend.
@@ -16,8 +16,7 @@ No. It has a real FastAPI backend, operator dashboard, CLI, SDK, deployment asse
 - `pico.mutx.dev`
 - `app.mutx.dev/control/*`
 
-## Where should I look when docs drift?
-Code first:
+## Where do I check truth when docs drift?
 - `src/api/routes/`
 - `app/api/`
 - `app/`
@@ -32,7 +31,7 @@ Use repo-native checks:
 - `npx playwright test`
 
 ## Does MUTX support OIDC and RBAC?
-Yes. OIDC validation exists and RBAC is enforced across routes.
+Yes.
 
 ## Is PicoMUTX fully launched?
 No. It is preview.

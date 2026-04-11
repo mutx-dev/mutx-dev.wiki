@@ -1,25 +1,39 @@
 # Surface Matrix
 
-Supported surfaces:
+This is the sanity page for MUTX product surfaces.
+
+## Supported
 - `mutx.dev` - public marketing and release/download narrative
 - `mutx.dev/releases` - release summary
 - `mutx.dev/download/macos` - signed desktop handoff
 - `docs.mutx.dev` - canonical docs
 - `/docs` - self-hosted docs alternative
-- `app.mutx.dev/dashboard` - supported operator shell
+- `app.mutx.dev/dashboard` - supported operator dashboard
 
-Preview surfaces:
+## Preview
 - `pico.mutx.dev` - PicoMUTX beta
 - `app.mutx.dev/control/*` - browser control-plane demo
 
-Status definitions:
-- Supported = production-hosted, maintained, canonical for its lane
-- Preview = real code path, public enough to use, but still shifting and not fully complete
+## Definitions
+Supported means:
+- production-hosted
+- maintained
+- canonical for that lane
+- stable enough to be a primary promise
 
-Important truth rules:
-- Keep supported vs preview explicit
-- Keep demo surfaces out of primary stable claims unless their contracts are real
-- Trust code over copy
+Preview means:
+- real code path
+- publicly reachable or usable
+- changing fast
+- not fully complete across all contracts or UX surfaces
+
+## Important truth
+A public route existing does not automatically make it supported.
+
+MUTX should keep:
+- supported surfaces in primary claims
+- preview surfaces explicitly labeled
+- demo routes out of stable product framing unless they have real durable contracts
 
 Source doc:
 - https://github.com/mutx-dev/mutx-dev/blob/main/docs/surfaces.md

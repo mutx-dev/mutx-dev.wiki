@@ -1,29 +1,34 @@
 # PicoMUTX
 
-PicoMUTX is the guided first-agent beta lane.
+PicoMUTX is the guided first-agent beta lane inside MUTX.
 
-Current role:
-- landing page and guided onboarding
-- academy and lessons
-- grounded tutor
-- support lane
-- autopilot bridge
-- reuse of some MUTX dashboard/runtime signals when authenticated
+## What it is for
+- helping founders and operators ship an initial agent faster
+- onboarding-first product path
+- academy, lessons, tutor, support, and autopilot bridge
 
-Current status:
-- preview, not fully finished product surface
-- useful today, but still changing quickly
+## Current status
+Preview.
+
+That means:
+- real code exists
+- useful today
+- still changing quickly
 - not billing-complete
-- not proof that every deeper control-plane action is fully durable end to end
+- not proof that every deeper control-plane action is fully production-complete end to end
 
-Source of truth in repo:
+## Repo source of truth
 - `app/pico/`
 - `components/pico/`
 - `lib/pico/`
 
-Relevant live domain:
+## Live surface
 - https://pico.mutx.dev
 
-Relevant source docs:
+## Product discipline
+Pico should stay narrow and honest.
+Do not present it like the entire mature control plane.
+
+References:
 - https://github.com/mutx-dev/mutx-dev/blob/main/docs/surfaces.md
 - https://github.com/mutx-dev/mutx-dev/blob/main/PRD_PICOMUTX.md

@@ -1,15 +1,15 @@
 # Operations and Validation
 
-Baseline validation commands:
+If you change MUTX, verify it like an operator, not a poet.
 
-Frontend:
+## Frontend checks
 ```bash
 npm run build
 npm run typecheck
 npm run lint
 ```
 
-Backend:
+## Backend checks
 ```bash
 ruff check src/api cli sdk
 black --check src/api cli sdk
@@ -17,35 +17,29 @@ python -m compileall src/api cli sdk/mutx
 pytest
 ```
 
-Playwright:
+## E2E
 ```bash
 npx playwright test
 ```
 
-Infra:
+## Infra validation
 ```bash
 make -C infrastructure tf-fmt
 make -C infrastructure tf-validate
 make -C infrastructure ansible-lint
 ```
 
-Observability conventions:
-- span naming pattern: `mutx.<operation>`
-- common attributes:
-  - `agent.id`
-  - `session.id`
-  - `trace.id`
+## Good MUTX validation habits
+- verify route truth in code before updating docs
+- verify app truth before updating marketing claims
+- build before Playwright when standalone output matters
+- keep docs, CLI, SDK, and backend examples aligned to `/v1/*`
 
-Examples:
-- `mutx.agent.execute`
-- `mutx.llm.call`
-- `mutx.tool.execution`
-- `mutx.session.start`
+## Common operator truths
+- `scripts/test.sh` is still the broad repo-native baseline
+- dashboard maturity does not equal full backend parity
+- preview surfaces should stay labeled preview
+- signed desktop and release pages need extra honesty because users trust them first
 
-Telemetry source:
-- `sdk/mutx/telemetry.py`
-- `src/api/middleware/tracing.py`
-- `/v1/telemetry/config`
-
-Best grounding doc:
+## Best source file
 - https://github.com/mutx-dev/mutx-dev/blob/main/AGENTS.md

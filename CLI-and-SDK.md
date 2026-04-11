@@ -1,29 +1,39 @@
 # CLI and SDK
 
-CLI
-- terminal-first operator workflows
-- grouped commands include auth, agent, deployment, assistant, runtime, setup, governance, and observability
-- compatibility aliases still exist, but they increase docs burden
+## CLI
+The CLI is terminal-first and broad enough for real operator workflows.
 
-SDK
-- Python SDK under `sdk/mutx/`
-- useful sync client with real `/v1/*` coverage
-- `MutxAsyncClient` remains limited and should be documented honestly as such
+Main command groups include:
+- auth
+- agent
+- deployment
+- assistant
+- runtime
+- setup
+- governance
+- observability
 
-Install / bootstrap examples:
+Reality note:
+- compatibility aliases still exist
+- aliases help users, but they increase docs burden and drift risk
 
+## SDK
+- Python SDK lives under `sdk/mutx/`
+- sync client is useful and aligned with the real `/v1/*` contract
+- async support exists but remains limited and should stay documented honestly
+
+## Typical install path
 ```bash
 brew tap mutx-dev/homebrew-tap && brew install mutx
 mutx setup hosted
 ```
 
 Developer install:
-
 ```bash
 pip install -e ".[dev]"
 ```
 
-Docs and source:
+References:
 - https://github.com/mutx-dev/mutx-dev/blob/main/docs/cli.md
 - https://github.com/mutx-dev/mutx-dev/blob/main/docs/sdk.md
 - https://github.com/mutx-dev/mutx-dev/tree/main/cli

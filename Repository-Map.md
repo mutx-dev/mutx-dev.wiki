@@ -1,22 +1,25 @@
 # Repository Map
 
-Top-level map:
+## Top-level areas
 - `app/` - Next.js App Router frontend
 - `app/api/` - browser-facing route handlers and proxies
-- `components/` - shared UI
-- `lib/` - shared TS utilities
-- `src/api/` - FastAPI backend, models, services, integrations
-- `cli/` - Click CLI
+- `components/` - shared UI components
+- `lib/` - shared TS utilities and product helpers
+- `src/api/` - FastAPI backend, middleware, routes, services, models
+- `cli/` - Click CLI and TUI
 - `sdk/mutx/` - Python SDK
 - `tests/api/` - pytest API tests
 - `tests/unit/` - Jest frontend tests
 - `tests/website.spec.ts` - Playwright smoke tests
-- `infrastructure/` - Terraform, Ansible, Helm, monitoring
+- `infrastructure/` - Terraform, Ansible, Docker, Helm, monitoring
+- `agents/` - specialist agent definitions
 
-Important truth notes:
+## Ground truth notes
 - public backend routes live under `/v1/*`
-- auth + RBAC are real and enforced
+- RBAC and OIDC are real
 - docs can drift; source code wins
+- website behavior belongs in `app/`
+- backend control-plane behavior belongs in `src/api/`
 
-Best repo-grounding file:
+Best grounding file:
 - https://github.com/mutx-dev/mutx-dev/blob/main/AGENTS.md

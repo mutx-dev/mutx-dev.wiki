@@ -2,41 +2,45 @@
 
 MUTX is a source-available control plane for running AI agents in production.
 
-This wiki is the operator-facing map of the product: what exists, how the pieces fit, how to deploy it, and where the live source of truth lives in the repo.
+This wiki is the serious operator map: product surfaces, architecture, contracts, deployment paths, validation rules, and the repo truth you actually need when shipping or operating MUTX.
 
-Best starting points:
+## Start here
+- [[What MUTX Is]]
 - [[Quick Start]]
+- [[Surface Matrix]]
 - [[Architecture]]
 - [[API and Contracts]]
 - [[Deployment]]
-- [[Surface Matrix]]
-- [[PicoMUTX]]
 - [[Operations and Validation]]
 - [[Roadmap and Status]]
 - [[FAQ]]
 
-Core product surfaces:
-- mutx.dev - public landing, downloads, releases
-- docs.mutx.dev - canonical docs and API reference
-- app.mutx.dev/dashboard - supported operator dashboard
-- pico.mutx.dev - PicoMUTX beta / guided first-agent path
-- api.mutx.dev - public API base
+## Product surfaces
+- `mutx.dev` - public landing, releases, downloads
+- `docs.mutx.dev` - canonical docs and API reference
+- `app.mutx.dev/dashboard` - supported operator dashboard
+- `app.mutx.dev/control/*` - preview control demo
+- `pico.mutx.dev` - PicoMUTX beta
+- `api.mutx.dev` - direct API base
 
-Repo truth:
-- Main repo: https://github.com/mutx-dev/mutx-dev
-- Default branch: `main`
-- Backend contract lives under `/v1/*`
-
-What MUTX includes:
-- FastAPI control plane API
-- Next.js landing site and operator surfaces
-- macOS desktop download lane
+## What MUTX actually includes
+- FastAPI control plane mounted under `/v1/*`
+- Next.js website and operator surfaces
 - CLI and TUI
 - Python SDK
+- signed desktop download lane
 - Docker, Terraform, Ansible, Helm, monitoring
+- observability and governance primitives
 
-Principles:
-- Trust code over stale prose
-- Keep supported vs preview surfaces explicit
-- Prefer truthful operator docs over polished fiction
+## Truth rules
+- Trust source code and config over stale docs
+- Keep supported vs preview explicit
 - Treat dashboard, API, CLI, SDK, and docs as one contract
+- Do not let marketing copy outrun implementation
+
+## Repo truth
+- Main repo: https://github.com/mutx-dev/mutx-dev
+- Default branch: `main`
+- Backend source of truth: `src/api/`
+- Frontend/operator source of truth: `app/`
+- Canonical contributor operating note: `AGENTS.md`

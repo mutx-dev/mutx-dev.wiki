@@ -1,22 +1,24 @@
 # MUTX Wiki
 
-## Start
+## Orientation
 - [[Home]]
+- [[What MUTX Is]]
 - [[Quick Start]]
 - [[FAQ]]
 
 ## Product
-- [[Architecture]]
 - [[Surface Matrix]]
 - [[PicoMUTX]]
 - [[Roadmap and Status]]
 
-## Technical
-- [[API and Contracts]]
+## System
+- [[Architecture]]
+- [[Control Plane API]]
+- [[Observability and Governance]]
 - [[CLI and SDK]]
+
+## Operating MUTX
 - [[Deployment]]
 - [[Operations and Validation]]
-
-## Repo
 - [[Repository Map]]
 - [[Contributing and Truth Rules]]
