@@ -3,7 +3,9 @@
 ## Orientation
 - [[Home]]
 - [[What MUTX Is]]
+- [[Glossary]]
 - [[Quick Start]]
+- [[First Day with MUTX]]
 - [[Command Cheat Sheet]]
 - [[FAQ]]
 
@@ -15,14 +17,17 @@
 - [[macOS App Internals]]
 - [[Release History]]
 - [[Release Operator Checklist]]
+- [[How to Ship a Release]]
 - [[Roadmap and Status]]
 
 ## System
 - [[Architecture]]
 - [[Architecture Diagrams]]
 - [[Control Plane API]]
+- [[API Prefix Index]]
 - [[Auth and Identity]]
 - [[Observability and Governance]]
+- [[Governance Policy Examples]]
 - [[Analytics and Observability Surfaces]]
 - [[CLI and SDK]]
 
@@ -42,6 +47,7 @@
 
 ## Operating MUTX
 - [[Deployment]]
+- [[Infrastructure and Helm Operations]]
 - [[Operator Dashboard Map]]
 - [[Dashboard Page-by-Page Map]]
 - [[Operations and Validation]]
@@ -53,8 +59,10 @@
 - [[Runbook - Budget or Cost Spike]]
 - [[Runbook - Swarm or Orchestration Broken]]
 - [[Debugging MUTX]]
+- [[How to Audit a Bad Run]]
 - [[OpenClaw and Local Runtime Lane]]
 - [[Repository Map]]
 - [[Subsystem Source Map]]
+- [[Where to Edit What]]
 - [[Docs Platform Internals]]
 - [[Contributing and Truth Rules]]

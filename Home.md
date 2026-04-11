@@ -8,7 +8,9 @@ This wiki is the serious operator map: product surfaces, architecture, contracts
 
 ## Start here
 - [[What MUTX Is]]
+- [[Glossary]]
 - [[Quick Start]]
+- [[First Day with MUTX]]
 - [[Command Cheat Sheet]]
 - [[Surface Matrix]]
 - [[Surface Validation Matrix]]
