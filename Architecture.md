@@ -1,5 +1,7 @@
 # Architecture
 
+![Platform visual](https://raw.githubusercontent.com/mutx-dev/mutx-dev/main/public/landing/docs-surface.png)
+
 MUTX is organized as a few clear surfaces sharing one contract.
 
 ## High-level shape
@@ -19,7 +21,7 @@ infrastructure/ ----- Docker, Terraform, Ansible, Helm, monitoring
 - `src/api/` - FastAPI backend, models, services, middleware, integrations
 - `cli/` - Click CLI and TUI
 - `sdk/mutx/` - Python SDK
-- `infrastructure/` - Terraform, Ansible, Helm, Docker, monitoring
+- `infrastructure/` - Docker, Terraform, Ansible, Helm, monitoring
 - `agents/` - specialist agent definitions
 
 ## Contract boundary
@@ -38,12 +40,12 @@ When docs drift, check:
 - governance integrates with Faramesh
 - dashboard and same-origin app proxies sit in front of parts of the backend contract
 
-## What matters operationally
-- `mutx.dev` is not the operator dashboard
-- `docs.mutx.dev` is not runtime truth by itself
-- `app.mutx.dev/dashboard` is the supported browser operator lane
-- `app.mutx.dev/control/*` is preview
-- `/docs` is the self-hosted docs alternative
+## Source of truth in code
+- backend app factory: `src/api/main.py`
+- route modules: `src/api/routes/`
+- browser-facing proxy routes: `app/api/`
+- operator shell: `app/dashboard/`
+- preview control shell: `app/control/`
 
 ## Deeper reading
 - [[Control Plane API]]

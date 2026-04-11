@@ -1,16 +1,19 @@
 # MUTX Wiki
 
+![MUTX demo](https://raw.githubusercontent.com/mutx-dev/mutx-dev/main/public/demo.gif)
+
 MUTX is a source-available control plane for running AI agents in production.
 
-This wiki is the serious operator map: product surfaces, architecture, contracts, deployment paths, validation rules, and the repo truth you actually need when shipping or operating MUTX.
+This wiki is the serious operator map: product surfaces, architecture, contracts, deployment paths, validation rules, incident runbooks, and the repo truth you actually need when shipping or operating MUTX.
 
 ## Start here
 - [[What MUTX Is]]
 - [[Quick Start]]
 - [[Surface Matrix]]
 - [[Architecture]]
-- [[API and Contracts]]
+- [[Control Plane API]]
 - [[Deployment]]
+- [[Runbooks]]
 - [[Operations and Validation]]
 - [[Roadmap and Status]]
 - [[FAQ]]

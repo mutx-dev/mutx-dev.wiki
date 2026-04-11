@@ -1,5 +1,7 @@
 # Desktop and Downloads
 
+![Release lane](https://raw.githubusercontent.com/mutx-dev/mutx-dev/main/public/landing/victory-core.png)
+
 The desktop/download lane is a trust surface.
 
 ## Public promises
@@ -16,11 +18,11 @@ People trust release/download pages early. If they drift from reality, the produ
 - release summary accuracy
 - dashboard and site references to current release
 
-## Main source areas
+## Source of truth in code
 - `app/releases/`
 - `app/download/`
-- desktop release helpers in `lib/`
-- docs releases pages
+- desktop helpers in `lib/`
+- release docs in `docs/releases/`
 
 ## Related pages
 - [[Surface Matrix]]

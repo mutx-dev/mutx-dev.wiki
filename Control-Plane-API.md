@@ -50,6 +50,12 @@ Quick route inventory:
 jq -r '.paths | keys[]' docs/api/openapi.json | sort
 ```
 
+## Source of truth in code
+- app factory: `src/api/main.py`
+- route definitions: `src/api/routes/`
+- browser proxy layer: `app/api/`
+- OpenAPI snapshot: `docs/api/openapi.json`
+
 ## References
 - API reference: https://github.com/mutx-dev/mutx-dev/blob/main/docs/api/reference.md
 - API overview: https://github.com/mutx-dev/mutx-dev/blob/main/docs/api/index.md

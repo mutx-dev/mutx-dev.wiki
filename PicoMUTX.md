@@ -1,5 +1,7 @@
 # PicoMUTX
 
+![Pico visual](https://raw.githubusercontent.com/mutx-dev/mutx-dev/main/public/pico/logo.webp)
+
 PicoMUTX is the guided first-agent beta lane inside MUTX.
 
 ## What it is for
@@ -17,7 +19,7 @@ That means:
 - not billing-complete
 - not proof that every deeper control-plane action is fully production-complete end to end
 
-## Repo source of truth
+## Source of truth in code
 - `app/pico/`
 - `components/pico/`
 - `lib/pico/`

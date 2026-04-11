@@ -35,6 +35,12 @@ make -C infrastructure ansible-lint
 - build before Playwright when standalone output matters
 - keep docs, CLI, SDK, and backend examples aligned to `/v1/*`
 
+## Source of truth in code
+- frontend checks: `package.json`, `playwright.config.ts`
+- backend checks: `src/api/`, `tests/api/`
+- frontend tests: `tests/unit/`, `tests/website.spec.ts`
+- infra checks: `infrastructure/`
+
 ## Common operator truths
 - `scripts/test.sh` is still the broad repo-native baseline
 - dashboard maturity does not equal full backend parity
