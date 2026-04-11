@@ -9,10 +9,12 @@
 
 ## Product
 - [[Surface Matrix]]
+- [[Surface Validation Matrix]]
 - [[PicoMUTX]]
 - [[Desktop and Downloads]]
 - [[macOS App Internals]]
 - [[Release History]]
+- [[Release Operator Checklist]]
 - [[Roadmap and Status]]
 
 ## System
@@ -35,13 +37,21 @@
 - [[Swarms]]
 - [[Approvals and Governance Workflows]]
 - [[Templates and Starter Flows]]
+- [[Template to Deploy Workflow]]
 - [[Leads, Newsletter, and Contact Flows]]
 
 ## Operating MUTX
 - [[Deployment]]
 - [[Operator Dashboard Map]]
+- [[Dashboard Page-by-Page Map]]
 - [[Operations and Validation]]
 - [[Runbooks]]
+- [[Runbook - Auth or Login Is Broken]]
+- [[Runbook - Dashboard and API Drift]]
+- [[Runbook - Release or Download Lane Broken]]
+- [[Runbook - Docs Drift]]
+- [[Runbook - Budget or Cost Spike]]
+- [[Runbook - Swarm or Orchestration Broken]]
 - [[Debugging MUTX]]
 - [[OpenClaw and Local Runtime Lane]]
 - [[Repository Map]]
