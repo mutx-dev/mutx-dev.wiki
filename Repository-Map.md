@@ -14,12 +14,26 @@
 - `infrastructure/` - Terraform, Ansible, Docker, Helm, monitoring
 - `agents/` - specialist agent definitions
 
+## What questions this page should answer
+- where a subsystem actually lives
+- where to start reading when debugging a surface
+- how not to patch the wrong layer
+
 ## Ground truth notes
 - public backend routes live under `/v1/*`
-- RBAC and OIDC are real
+- auth + RBAC are real and enforced
 - docs can drift; source code wins
 - website behavior belongs in `app/`
 - backend control-plane behavior belongs in `src/api/`
 
-Best grounding file:
+## What can drift
+- contributors remembering old file ownership patterns
+- UI people patching backend problems in frontend copy
+- docs/rendering changes made without touching SUMMARY or render helpers
+
+## Anti-patterns
+- fixing symptoms in the nearest visible file
+- assuming repo proximity equals ownership
+
+## Best grounding file
 - https://github.com/mutx-dev/mutx-dev/blob/main/AGENTS.md

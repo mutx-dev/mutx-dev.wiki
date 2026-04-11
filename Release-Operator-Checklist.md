@@ -29,6 +29,21 @@ npm run desktop:release:validate
 - verify `api.mutx.dev/health`
 - verify `api.mutx.dev/ready`
 
+## Operator questions
+- do all public-facing release surfaces agree
+- are artifacts, docs, and health checks telling one story
+- is this release actually ready or just tagged
+
+## What can drift
+- GitHub release versus docs-backed release note
+- release summary versus actual artifact set
+- health green while public release posture remains stale
+
+## Failure modes
+- release tagged before the public lane is coherent
+- docs and website disagree about the shipped version
+- artifacts exist but validation lane was weak or skipped
+
 ## Source of truth
 - `docs/changelog-status.md`
 - `docs/releases/`

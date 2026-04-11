@@ -2,6 +2,11 @@
 
 If you change MUTX, verify it like an operator, not a poet.
 
+## What questions this page should answer
+- what checks are actually trusted
+- which checks belong to frontend, backend, infra, or end-to-end validation
+- how to avoid mistaking one green signal for whole-system truth
+
 ## Frontend checks
 ```bash
 npm run build
@@ -40,6 +45,20 @@ make -C infrastructure ansible-lint
 - backend checks: `src/api/`, `tests/api/`
 - frontend tests: `tests/unit/`, `tests/website.spec.ts`
 - infra checks: `infrastructure/`
+
+## What can drift
+- passing one layer and assuming the rest are green
+- app validation being mistaken for infra validation
+- docs examples surviving after route or setup changes
+
+## Failure modes
+- local build passes while public release/download posture is wrong
+- route tests pass while dashboard/proxy behavior is still misleading
+- infra drift remains invisible because only app checks ran
+
+## Anti-patterns
+- claiming success off one happy path
+- skipping verification because the UI looks stable
 
 ## Common operator truths
 - `scripts/test.sh` is still the broad repo-native baseline

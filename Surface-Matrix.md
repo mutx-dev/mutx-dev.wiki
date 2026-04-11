@@ -1,39 +1,37 @@
 # Surface Matrix
 
-This is the sanity page for MUTX product surfaces.
+This document maps MUTX's public surfaces and their maturity level so users can see what is supported, what remains preview, and where the browser demo still diverges from the stable operator path.
 
-## Supported
-- `mutx.dev` - public marketing and release/download narrative
-- `mutx.dev/releases` - release summary
-- `mutx.dev/download/macos` - signed desktop handoff
-- `docs.mutx.dev` - canonical docs
-- `/docs` - self-hosted docs alternative
-- `app.mutx.dev/dashboard` - supported operator dashboard
+## What questions this page should answer
+- which surfaces are supported versus preview
+- which host is meant for what job
+- where operators should and should not anchor trust
 
-## Preview
-- `pico.mutx.dev` - PicoMUTX beta
-- `app.mutx.dev/control/*` - browser control-plane demo
+## The Public Surfaces
+- `mutx.dev` - Supported
+- `pico.mutx.dev` - Preview
+- `mutx.dev/releases` - Supported
+- `mutx.dev/download/macos` - Supported
+- `docs.mutx.dev` - Supported
+- `/docs` - Supported
+- `app.mutx.dev/dashboard` - Supported
+- `app.mutx.dev/control/*` - Preview
 
-## Definitions
-Supported means:
-- production-hosted
-- maintained
-- canonical for that lane
-- stable enough to be a primary promise
+## What can drift
+- public reachability being mistaken for support level
+- preview shell pages being remembered as stable lanes
+- marketing copy flattening maturity distinctions
 
-Preview means:
-- real code path
-- publicly reachable or usable
-- changing fast
-- not fully complete across all contracts or UX surfaces
+## Failure modes
+- operators use a preview surface like a supported one
+- public narrative suggests parity where only part of the route chain is mature
+- release/download trust spills over into unrelated preview surfaces
 
-## Important truth
-A public route existing does not automatically make it supported.
+## Why this matters
+MUTX should be explicit about what is supported, what is useful-but-preview, and what still requires code-first skepticism.
 
-MUTX should keep:
-- supported surfaces in primary claims
-- preview surfaces explicitly labeled
-- demo routes out of stable product framing unless they have real durable contracts
-
-Source doc:
-- https://github.com/mutx-dev/mutx-dev/blob/main/docs/surfaces.md
+## Related pages
+- [[Surface Validation Matrix]]
+- [[Operator Dashboard Map]]
+- [[PicoMUTX]]
+- [[Desktop and Downloads]]

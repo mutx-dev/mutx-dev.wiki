@@ -14,10 +14,25 @@ Webhooks are part of the real operator contract in MUTX.
 - dashboard API key and webhook surfaces
 - docs/api/webhooks.md
 
+## Operator questions
+- is the browser flow equivalent to direct backend behavior here
+- where do delivery/test records actually come from
+- which integration claims are fully earned versus partially surfaced
+
+## What can drift
+- dashboard integration UX overpromising backend completeness
+- webhook examples drifting behind current route semantics
+- browser success states masking backend delivery weakness
+
+## Failure modes
+- webhook looks configured but delivery/test truth is thin
+- browser path and direct API path differ subtly
+- operators trust integration posture because the UI looks mature
+
 ## Operator advice
 Treat browser and CLI webhook flows as equivalent only when the current code proves it. The right answer may still be CLI/API-first for some operations.
 
 ## Related pages
-- [[Control Plane API]]
-- [[CLI and SDK]]
-- [[Operations and Validation]]
+- [[Route Family - Webhooks and API Keys]]
+- [[Leads, Newsletter, and Contact Flows]]
+- [[Runbook - Dashboard and API Drift]]
