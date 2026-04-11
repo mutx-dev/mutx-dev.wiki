@@ -7,6 +7,7 @@
 - [[Quick Start]]
 - [[First Day with MUTX]]
 - [[Command Cheat Sheet]]
+- [[Screenshot Atlas]]
 - [[FAQ]]
 
 ## Product
@@ -45,9 +46,18 @@
 - [[Template to Deploy Workflow]]
 - [[Leads, Newsletter, and Contact Flows]]
 
+## Workflows
+- [[Workflow---Deploy-First-Assistant]]
+- [[Workflow---Recover-Broken-Login]]
+- [[Workflow---Inspect-a-Run]]
+- [[Workflow---Validate-Docs-Truth]]
+- [[Workflow---Ship-a-Release]]
+
 ## Operating MUTX
 - [[Deployment]]
 - [[Infrastructure and Helm Operations]]
+- [[Railway Operations]]
+- [[Local-Developer-Bootstrap]]
 - [[Operator Dashboard Map]]
 - [[Dashboard Page-by-Page Map]]
 - [[Operations and Validation]]
@@ -58,6 +68,7 @@
 - [[Runbook - Docs Drift]]
 - [[Runbook - Budget or Cost Spike]]
 - [[Runbook - Swarm or Orchestration Broken]]
+- [[Troubleshooting-Decision-Trees]]
 - [[Debugging MUTX]]
 - [[How to Audit a Bad Run]]
 - [[OpenClaw and Local Runtime Lane]]
