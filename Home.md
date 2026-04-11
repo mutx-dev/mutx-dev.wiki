@@ -4,7 +4,7 @@
 
 MUTX is a source-available control plane for running AI agents in production.
 
-This wiki is the serious operator map: product surfaces, architecture, contracts, deployment paths, validation rules, incident runbooks, release history, and the repo truth you actually need when shipping or operating MUTX.
+This wiki is the serious operator map: product surfaces, architecture, contracts, deployment paths, validation rules, incident runbooks, release history, subsystem source maps, and the repo truth you actually need when shipping or operating MUTX.
 
 ## Start here
 - [[What MUTX Is]]
@@ -14,6 +14,7 @@ This wiki is the serious operator map: product surfaces, architecture, contracts
 - [[Control Plane API]]
 - [[Release History]]
 - [[Runbooks]]
+- [[Debugging MUTX]]
 - [[Operations and Validation]]
 - [[FAQ]]
 

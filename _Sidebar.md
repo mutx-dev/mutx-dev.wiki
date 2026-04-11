@@ -28,11 +28,17 @@
 - [[Route Family - Webhooks and API Keys]]
 - [[Route Family - Telemetry]]
 - [[RAG and Scheduler]]
+- [[Budgets and Usage]]
+- [[Swarms]]
+- [[Approvals and Governance Workflows]]
 
 ## Operating MUTX
 - [[Deployment]]
+- [[Operator Dashboard Map]]
 - [[Operations and Validation]]
 - [[Runbooks]]
+- [[Debugging MUTX]]
 - [[Repository Map]]
 - [[Subsystem Source Map]]
+- [[Docs Platform Internals]]
 - [[Contributing and Truth Rules]]

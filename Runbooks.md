@@ -26,3 +26,4 @@ This is the operator entry point for practical MUTX maintenance.
 - [[Surface Matrix]]
 - [[Desktop and Downloads]]
 - [[Webhooks and Integrations]]
+- [[Debugging MUTX]]
