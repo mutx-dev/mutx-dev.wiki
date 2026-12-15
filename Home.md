@@ -1,56 +1,26 @@
-# MUTX Wiki
+# MUTX for Mac
 
-![MUTX demo](https://raw.githubusercontent.com/mutx-dev/mutx-dev/main/public/demo.gif)
+MUTX shows what’s taking up space on your Mac and helps you clear files you no longer need. It runs locally, with no account or subscription.
 
-MUTX is a source-available control plane for running AI agents in production.
+[Download for Mac](https://mutx.dev/download/macos) · [Cleanup rules](https://github.com/mutx-dev/mutx-dev/blob/main/docs/tidy.md) · [Release notes](https://github.com/mutx-dev/mutx-dev/releases/latest)
 
-This wiki is the serious operator map: product surfaces, architecture, contracts, deployment paths, validation rules, incident runbooks, release history, subsystem source maps, operator workflows, and the repo truth you actually need when shipping or operating MUTX.
+## Start with storage
 
-## Start here
-- [[What MUTX Is]]
-- [[Glossary]]
-- [[Quick Start]]
-- [[First Day with MUTX]]
-- [[Command Cheat Sheet]]
-- [[Screenshot Atlas]]
-- [[Surface Matrix]]
-- [[Surface Validation Matrix]]
-- [[Architecture]]
-- [[Control Plane API]]
-- [[Release History]]
-- [[Release Operator Checklist]]
-- [[Runbooks]]
-- [[Troubleshooting-Decision-Trees]]
-- [[Debugging MUTX]]
-- [[Operations and Validation]]
-- [[FAQ]]
+1. Open **Storage** to see which folders use the most space. Look at growth over time to find the ones that keep filling up.
+2. Review the files MUTX found. Old builds, caches, logs, temporary files and idle worktrees can take up space long after a project is done.
+3. Choose what to move. MUTX checks for active work and file changes again before cleanup.
+4. Open **Activity** to see what moved and restore available items. Files in Trash still occupy space. Emptying Trash ends Undo for those items.
 
-## Product surfaces
-- `mutx.dev` - public landing, releases, downloads
-- `docs.mutx.dev` - canonical docs and API reference
-- `app.mutx.dev/dashboard` - supported operator dashboard
-- `app.mutx.dev/control/*` - preview control demo
-- `pico.mutx.dev` - PicoMUTX beta
-- `api.mutx.dev` - direct API base
+## Keep a folder
 
-## What MUTX actually includes
-- FastAPI control plane mounted under `/v1/*`
-- Next.js website and operator surfaces
-- CLI and TUI
-- Python SDK
-- signed desktop download lane
-- Docker, Terraform, Ansible, Helm, monitoring
-- observability and governance primitives
+Place a `.mutx-keep` file inside a folder to exclude it from cleanup. Use this for project files, original work or anything you want to keep locally.
 
-## Truth rules
-- Trust source code and config over stale docs
-- Keep supported vs preview explicit
-- Treat dashboard, API, CLI, SDK, and docs as one contract
-- Do not let marketing copy outrun implementation
+## Pair with Bollard
 
-## Repo truth
-- Main repo: https://github.com/mutx-dev/mutx-dev
-- Default branch: `main`
-- Backend source of truth: `src/api/`
-- Frontend/operator source of truth: `app/`
-- Canonical contributor operating note: `AGENTS.md`
+**MUTX shows what’s taking up space. [Bollard](https://getbollard.pages.dev/) shows what’s running.** If a development server is still using a project, Bollard can flag its folders so MUTX skips them.
+
+Install Bollard in Applications and enable the Bollard connection in MUTX settings. The two apps share active folder information locally. MUTX also works on its own.
+
+## Get help
+
+MUTX requires macOS 14 or later. Worktree cleanup requires Git 2.43 or later. To [report an issue](https://github.com/mutx-dev/mutx-dev/issues/new), include the MUTX and macOS versions and remove private paths from screenshots.
